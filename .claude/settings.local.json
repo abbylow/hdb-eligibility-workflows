@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.hdb.gov.sg)",
+      "WebFetch(domain:www.cpf.gov.sg)",
+      "WebFetch(domain:www.moneysmart.sg)",
+      "WebSearch",
+      "WebFetch(domain:dollarsandsense.sg)",
+      "WebFetch(domain:www.propertyguru.com.sg)",
+      "WebFetch(domain:www.99.co)",
+      "WebFetch(domain:blog.seedly.sg)",
+      "WebFetch(domain:www.asiaone.com)",
+      "Bash(npx create-next-app@latest *)"
+    ]
+  }
+}
