@@ -10,7 +10,11 @@
       "WebFetch(domain:www.99.co)",
       "WebFetch(domain:blog.seedly.sg)",
       "WebFetch(domain:www.asiaone.com)",
-      "Bash(npx create-next-app@latest *)"
+      "Bash(npx create-next-app@latest *)",
+      "Bash(npx shadcn@latest *)",
+      "Bash(npx tsc *)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8888)"
     ]
   }
 }

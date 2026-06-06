@@ -1,0 +1,370 @@
+{
+  "schemes": {
+    "bto": {
+      "id": "bto",
+      "name": "BTO (Build-To-Order)",
+      "description": "New flats directly from HDB",
+      "eligibilitySchemes": [
+        {
+          "id": "public",
+          "name": "Public Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Married", "Engaged"],
+            "maxMonthlyIncome": 14000,
+            "propertyRestriction": "Cannot own private property. Must not have disposed of private residential property within 30 months before HFE application.",
+            "firstTimerPreference": true,
+            "notes": "Married couples, parent(s) with child(ren), or applicant with parents/siblings forming a family nucleus. 1 SC + 1 SPR (no SC children) incurs $10,000 premium. Income ceiling $21,000 for Multi-Generation/3Gen flat applications."
+          }
+        },
+        {
+          "id": "fianceFiancee",
+          "name": "Fiance/Fiancee Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Engaged"],
+            "maxMonthlyIncome": 14000,
+            "propertyRestriction": "Cannot own private property. Must not have disposed of private residential property within 30 months before HFE application.",
+            "firstTimerPreference": true,
+            "notes": "Engaged couples. Must solemnise marriage within 3 months from legal completion of flat purchase. Failure to do so may result in cancellation of flat allocation."
+          }
+        },
+        {
+          "id": "orphans",
+          "name": "Orphans Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+            "maxMonthlyIncome": 14000,
+            "propertyRestriction": "Cannot own private property. Must not have disposed of private residential property within 30 months before HFE application.",
+            "firstTimerPreference": true,
+            "notes": "Orphaned siblings (both parents deceased) who are all single (unmarried, divorced, or widowed). At least one deceased parent must have been SC or SPR. Married siblings cannot be part of this application."
+          }
+        },
+        {
+          "id": "nonCitizenSpouse",
+          "name": "Non-Citizen Spouse Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["Foreigner"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Married"],
+            "maxMonthlyIncome": 14000,
+            "propertyRestriction": "Cannot own private property. Must not have disposed of private residential property within 30 months before HFE application.",
+            "firstTimerPreference": true,
+            "notes": "SC married to a non-citizen non-PR foreigner holding valid LTVP, EP, S Pass, or other valid work/visit pass. Non-citizen spouse listed as essential occupier, not co-owner. Restricted to 2-room Flexi only."
+          }
+        },
+        {
+          "id": "singles",
+          "name": "Single Singapore Citizen Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": null,
+            "minAge": 35,
+            "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+            "maxMonthlyIncome": 7000,
+            "propertyRestriction": "Cannot own private property. Must not have disposed of private residential property within 30 months before HFE application. Only 2-room Flexi flats.",
+            "firstTimerPreference": true,
+            "notes": "SC singles aged 35+. Exception: widowed/divorced with children under legal custody minimum age is 21. 2-room Flexi only in all locations including Plus and Prime (from Oct 2024). EHG (Singles) up to $40,000 for income up to $4,500/month."
+          }
+        },
+        {
+          "id": "jointSingles",
+          "name": "Joint Singles Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC"],
+            "minAge": 35,
+            "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+            "maxMonthlyIncome": 7000,
+            "propertyRestriction": "Cannot own private property. Must not have disposed of private residential property within 30 months before HFE application. Only 2-room Flexi flats.",
+            "firstTimerPreference": true,
+            "notes": "Two to four SC singles all aged 35+, all single (unmarried, divorced, or widowed). All applicants must be SC. 2-room Flexi only in all locations including Plus and Prime (from Oct 2024). Income cap is $7,000 per applicant."
+          }
+        }
+      ]
+    },
+    "resale": {
+      "id": "resale",
+      "name": "Resale HDB",
+      "description": "Purchasing a resale flat on the open market",
+      "eligibilitySchemes": [
+        {
+          "id": "public",
+          "name": "Public Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Married", "Engaged", "Divorced", "Widowed"],
+            "maxMonthlyIncome": null,
+            "propertyRestriction": "Must not own or have disposed of any private residential property within 30 months before application. Ethnic Integration Policy (EIP) and SPR quota must be satisfied.",
+            "firstTimerPreference": false,
+            "notes": "Must form a family nucleus. No income ceiling for purchase. CPF Family Grant income ceiling $14,000/month ($21,000 for extended family). MOP is 5 years."
+          }
+        },
+        {
+          "id": "fianceFiancee",
+          "name": "Fiance/Fiancee Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Engaged"],
+            "maxMonthlyIncome": null,
+            "propertyRestriction": "Neither applicant may own or have disposed of any private residential property within 30 months before application. Must marry within 3 months of flat purchase (key collection).",
+            "firstTimerPreference": false,
+            "notes": "Engaged couples must register marriage within 3 months after collecting keys. Failure may require flat to be returned/sold. No income ceiling for purchase. MOP is 5 years."
+          }
+        },
+        {
+          "id": "nonCitizenSpouse",
+          "name": "Non-Citizen Spouse Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["Foreigner"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Married"],
+            "maxMonthlyIncome": null,
+            "propertyRestriction": "SC applicant and non-citizen spouse must not own or have disposed of any private residential property within 30 months before application.",
+            "firstTimerPreference": false,
+            "notes": "SC married to a non-citizen (non-SPR) foreigner. Non-citizen does NOT need to be SPR. CPF Family Grant income ceiling $14,000/month. Non-citizen spouse's income included in household income assessment for grants. MOP is 5 years."
+          }
+        },
+        {
+          "id": "singles",
+          "name": "Single Singapore Citizen Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": null,
+            "minAge": 35,
+            "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+            "maxMonthlyIncome": null,
+            "propertyRestriction": "Must not own or have disposed of any private residential property within 30 months before application.",
+            "firstTimerPreference": false,
+            "notes": "Single SC aged 35+ can buy any resale flat up to 5-room alone. No income ceiling for purchase. CPF Singles Grant income ceiling $7,000/month. MOP is 5 years."
+          }
+        },
+        {
+          "id": "jointSingles",
+          "name": "Joint Singles Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC"],
+            "minAge": 35,
+            "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+            "maxMonthlyIncome": null,
+            "propertyRestriction": "None of the co-applicants may own or have disposed of any private residential property within 30 months before application.",
+            "firstTimerPreference": false,
+            "notes": "Two to four SC singles all aged 35+, all single. All must be SC. Can buy any resale flat. CPF Singles Grant assessed per applicant (income ceiling $7,000/month each). MOP is 5 years."
+          }
+        }
+      ]
+    },
+    "ec": {
+      "id": "ec",
+      "name": "Executive Condominium (EC)",
+      "description": "Semi-private housing by private developers, subsidised by HDB",
+      "eligibilitySchemes": [
+        {
+          "id": "public",
+          "name": "Public Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Married", "Divorced", "Widowed"],
+            "maxMonthlyIncome": 16000,
+            "propertyRestriction": "Cannot own or have disposed of any private residential property within 30 months. Second-timers must serve 30-month wait-out period after disposing HDB flat. Existing HDB flat owners must dispose within 6 months of EC TOP.",
+            "firstTimerPreference": true,
+            "notes": "At least one applicant must be SC. Income ceiling $16,000/month. HFE letter mandatory. MOP is 5 years before selling on open market to SC/SPR; full privatisation at 10 years."
+          }
+        },
+        {
+          "id": "fianceFiancee",
+          "name": "Fiance/Fiancee Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Engaged"],
+            "maxMonthlyIncome": 16000,
+            "propertyRestriction": "Cannot own or have disposed of any private residential property within 30 months. Must register marriage within 3 months of EC key collection.",
+            "firstTimerPreference": true,
+            "notes": "At least one must be SC. Must solemnise marriage within 3 months of EC key collection. Income ceiling $16,000/month. HFE letter mandatory."
+          }
+        },
+        {
+          "id": "orphans",
+          "name": "Orphans Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC", "PR"],
+            "minAge": 21,
+            "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+            "maxMonthlyIncome": 16000,
+            "propertyRestriction": "Cannot own or have disposed of any private residential property within 30 months.",
+            "firstTimerPreference": true,
+            "notes": "Unmarried SC aged 21+, both parents deceased. Must apply with at least 1 sibling who is SC/SPR. Income ceiling $16,000/month."
+          }
+        },
+        {
+          "id": "jointSingles",
+          "name": "Joint Singles Scheme",
+          "conditions": {
+            "applicantCitizenship": ["SC"],
+            "coApplicantCitizenship": ["SC"],
+            "minAge": 35,
+            "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+            "maxMonthlyIncome": 16000,
+            "propertyRestriction": "Cannot own private property or HDB flat (or must have served MOP and disposed). Must not have disposed of any private residential property within 30 months.",
+            "firstTimerPreference": true,
+            "notes": "Two to four SC singles all aged 35+, all single. All applicants must be SC. Income ceiling $16,000/month. HFE letter mandatory."
+          }
+        }
+      ]
+    }
+  },
+  "grants": {
+    "ehg": {
+      "id": "ehg",
+      "name": "Enhanced CPF Housing Grant (EHG)",
+      "description": "Helps first-timer families buy their first HDB flat (BTO or resale)",
+      "applicableSchemes": ["bto", "resale"],
+      "tiers": [
+        { "maxMonthlyIncome": 1500, "amount": 120000 },
+        { "maxMonthlyIncome": 2000, "amount": 110000 },
+        { "maxMonthlyIncome": 2500, "amount": 105000 },
+        { "maxMonthlyIncome": 3000, "amount": 95000 },
+        { "maxMonthlyIncome": 3500, "amount": 90000 },
+        { "maxMonthlyIncome": 4000, "amount": 80000 },
+        { "maxMonthlyIncome": 4500, "amount": 70000 },
+        { "maxMonthlyIncome": 5000, "amount": 65000 },
+        { "maxMonthlyIncome": 5500, "amount": 55000 },
+        { "maxMonthlyIncome": 6000, "amount": 50000 },
+        { "maxMonthlyIncome": 6500, "amount": 40000 },
+        { "maxMonthlyIncome": 7000, "amount": 30000 },
+        { "maxMonthlyIncome": 7500, "amount": 25000 },
+        { "maxMonthlyIncome": 8000, "amount": 20000 },
+        { "maxMonthlyIncome": 8500, "amount": 10000 },
+        { "maxMonthlyIncome": 9000, "amount": 5000 }
+      ],
+      "conditions": {
+        "applicantCitizenship": ["SC"],
+        "allowedMaritalStatus": ["Married", "Engaged", "Divorced", "Widowed"],
+        "firstTimerOnly": true,
+        "requiresEmployment": true,
+        "notes": "Both applicant and co-applicant must be first-timers. At least one SC required. At least one applicant must have been continuously employed for 12 months prior to application (or self-employed with Medisave contributions). Income ceiling $9,000/month for couples."
+      }
+    },
+    "ehgSingles": {
+      "id": "ehgSingles",
+      "name": "EHG (Singles)",
+      "description": "Enhanced CPF Housing Grant for eligible singles buying BTO 2-room Flexi or resale flats",
+      "applicableSchemes": ["bto", "resale"],
+      "tiers": [
+        { "maxMonthlyIncome": 750, "amount": 60000 },
+        { "maxMonthlyIncome": 1000, "amount": 55000 },
+        { "maxMonthlyIncome": 1250, "amount": 52500 },
+        { "maxMonthlyIncome": 1500, "amount": 47500 },
+        { "maxMonthlyIncome": 1750, "amount": 45000 },
+        { "maxMonthlyIncome": 2000, "amount": 40000 },
+        { "maxMonthlyIncome": 2250, "amount": 35000 },
+        { "maxMonthlyIncome": 2500, "amount": 32500 },
+        { "maxMonthlyIncome": 2750, "amount": 27500 },
+        { "maxMonthlyIncome": 3000, "amount": 25000 },
+        { "maxMonthlyIncome": 3250, "amount": 20000 },
+        { "maxMonthlyIncome": 3500, "amount": 15000 },
+        { "maxMonthlyIncome": 3750, "amount": 12500 },
+        { "maxMonthlyIncome": 4000, "amount": 10000 },
+        { "maxMonthlyIncome": 4250, "amount": 5000 },
+        { "maxMonthlyIncome": 4500, "amount": 2500 }
+      ],
+      "conditions": {
+        "applicantCitizenship": ["SC"],
+        "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+        "minAge": 35,
+        "firstTimerOnly": true,
+        "notes": "For SC singles aged 35+ buying under Singles or Joint Singles Scheme. Also applies to the first-timer applicant in a first-timer + second-timer couple buying resale. Income ceiling $4,500/month."
+      }
+    },
+    "familyGrant": {
+      "id": "familyGrant",
+      "name": "CPF Housing Grant (Family Grant)",
+      "description": "Helps first-timer families buy a resale HDB flat",
+      "applicableSchemes": ["resale"],
+      "tiers": [
+        { "maxMonthlyIncome": 14000, "amount": 50000, "citizenshipTier": "both-sc", "flatType": "2-room to 4-room", "description": "Both applicants are SC, buying 2-room to 4-room flat" },
+        { "maxMonthlyIncome": 14000, "amount": 40000, "citizenshipTier": "both-sc", "flatType": "5-room or larger", "description": "Both applicants are SC, buying 5-room or larger flat" },
+        { "maxMonthlyIncome": 14000, "amount": 40000, "citizenshipTier": "one-sc-one-pr", "flatType": "2-room to 4-room", "description": "One SC, one PR, buying 2-room to 4-room flat" },
+        { "maxMonthlyIncome": 14000, "amount": 30000, "citizenshipTier": "one-sc-one-pr", "flatType": "5-room or larger", "description": "One SC, one PR, buying 5-room or larger flat" }
+      ],
+      "conditions": {
+        "applicantCitizenship": ["SC"],
+        "allowedMaritalStatus": ["Married", "Engaged", "Divorced", "Widowed"],
+        "firstTimerApplicant": true,
+        "notes": "Both applicants must be first-timers for full Family Grant. $50,000 (SC+SC) or $40,000 (SC+SPR) for 2-4 room; $40,000 (SC+SC) or $30,000 (SC+SPR) for 5-room or larger. Income ceiling $14,000/month. Combinable with EHG and PHG."
+      }
+    },
+    "halfHousingGrant": {
+      "id": "halfHousingGrant",
+      "name": "Half-Housing Grant",
+      "description": "For resale flat purchases where one applicant is first-timer and one is second-timer",
+      "applicableSchemes": ["resale"],
+      "tiers": [
+        { "maxMonthlyIncome": 14000, "amount": 25000, "citizenshipTier": "both-sc", "flatType": "2-room to 4-room", "description": "Both applicants are SC, buying 2-room to 4-room flat" },
+        { "maxMonthlyIncome": 14000, "amount": 20000, "citizenshipTier": "both-sc", "flatType": "5-room or larger", "description": "Both applicants are SC, buying 5-room or larger flat" },
+        { "maxMonthlyIncome": 14000, "amount": 20000, "citizenshipTier": "one-sc-one-pr", "flatType": "2-room to 4-room", "description": "One SC, one PR, buying 2-room to 4-room flat" },
+        { "maxMonthlyIncome": 14000, "amount": 15000, "citizenshipTier": "one-sc-one-pr", "flatType": "5-room or larger", "description": "One SC, one PR, buying 5-room or larger flat" }
+      ],
+      "conditions": {
+        "applicantCitizenship": ["SC"],
+        "allowedMaritalStatus": ["Married", "Engaged", "Divorced", "Widowed"],
+        "mixedTimerCouple": true,
+        "notes": "One applicant is first-timer SC, the other is second-timer. Exactly half the Family Grant amount, given to the first-timer only. First-timer also qualifies for EHG (Singles) based on their individual income. Income ceiling $14,000/month."
+      }
+    },
+    "phg": {
+      "id": "phg",
+      "name": "Proximity Housing Grant (PHG)",
+      "description": "Helps families and singles buy a resale flat near or with parents or child",
+      "applicableSchemes": ["resale"],
+      "tiers": [
+        { "type": "livingWith", "amount": 30000, "description": "Families buying to live with parents or child (same flat)" },
+        { "type": "livingNear", "amount": 20000, "description": "Families buying to live within 4km of parents or child" },
+        { "type": "livingWith-singles", "amount": 15000, "description": "Singles buying to live with parents or child (same flat)" },
+        { "type": "livingNear-singles", "amount": 10000, "description": "Singles buying to live within 4km of parents or child" }
+      ],
+      "conditions": {
+        "applicantCitizenship": ["SC"],
+        "allowedMaritalStatus": ["Married", "Engaged", "Single", "Divorced", "Widowed"],
+        "requiresProximityToParents": true,
+        "notes": "No income ceiling. Both first-timers and second-timers eligible. Family member (parents/child) must be SC or SPR. Must continue living in proximity for at least 5 years. $30,000/$20,000 for families; $15,000/$10,000 for singles. Combinable with EHG, Family Grant, and Half-Housing Grant."
+      }
+    },
+    "singlesGrant": {
+      "id": "singlesGrant",
+      "name": "CPF Housing Grant (Singles Grant)",
+      "description": "Helps eligible singles buy a resale HDB flat",
+      "applicableSchemes": ["resale"],
+      "tiers": [
+        { "maxMonthlyIncome": 7000, "amount": 40000, "flatType": "2-room to 4-room", "description": "Buying 2-room to 4-room resale flat" },
+        { "maxMonthlyIncome": 7000, "amount": 25000, "flatType": "5-room or larger", "description": "Buying 5-room or larger resale flat" }
+      ],
+      "conditions": {
+        "applicantCitizenship": ["SC"],
+        "allowedMaritalStatus": ["Single", "Divorced", "Widowed"],
+        "minAge": 35,
+        "firstTimerOnly": true,
+        "notes": "For SC singles aged 35+ buying a resale flat alone. For joint singles purchase (up to 4 persons), each eligible first-timer SC applicant receives the Singles Grant. $40,000 for 2-4 room; $25,000 for 5-room or larger. Income ceiling $7,000/month. Combinable with EHG (Singles) and PHG (Singles)."
+      }
+    }
+  }
+}
